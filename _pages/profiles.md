@@ -38,4 +38,21 @@ profiles:
 
 ### Program Committee Members
 
-To be announced.
+- Cecilia Aguerrebere (Intel Labs)
+- Zhichao Cao (Arizona State University)
+- Kanchan Chowdhury (Marquette University)
+- Magdalen Dobson Manohar (Microsoft Azure)
+- Shuang Hao (Beijing Jiaotong University)
+- Matteo Interlandi (Microsoft)
+- Xiangyu Ke (Zhejiang University)
+- Fabio Porto (LNCC)
+- Neeraj Prithyani (Expedia Group)
+- Gaurav Soni (Google)
+- Ji Sun (Tsinghua University)
+- Toni Taipalus (Tampere University)
+- Jin Wang (Arizona State University)
+- Mengzhao Wang (Hangzhou Dianzi University)
+- Xiaoying Wang (Microsoft)
+- Mingxi Wu (Google)
+- Feng Zhang (Renmin University of China)
+- Fuheng Zhao (University of Utah)
